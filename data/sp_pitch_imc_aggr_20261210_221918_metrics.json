@@ -1,0 +1,44 @@
+{
+  "file": "sp_pitch_imc_aggr_20261210_221918.csv",
+  "test": "SP",
+  "axis": "pitch",
+  "tuning": "Kc=1.1700, tauI=0.0550 s, tauD=0.0099 s",
+  "steps": [
+    {
+      "t_step": 2.003,
+      "sp_from": 0.0,
+      "sp_to": 10.0,
+      "rise_time": NaN,
+      "t10": NaN,
+      "t90": NaN,
+      "overshoot_ratio": 0.0,
+      "settling_time": NaN,
+      "offset": -20.784117647058824,
+      "iae": 103.756045
+    },
+    {
+      "t_step": 7.002,
+      "sp_from": 10.0,
+      "sp_to": -10.0,
+      "rise_time": NaN,
+      "t10": NaN,
+      "t90": NaN,
+      "overshoot_ratio": 0.7955,
+      "settling_time": NaN,
+      "offset": -2.7356862745098063,
+      "iae": 16.262739999999997
+    },
+    {
+      "t_step": 12.002,
+      "sp_from": -10.0,
+      "sp_to": 0.0,
+      "rise_time": NaN,
+      "t10": 3.1069999999999993,
+      "t90": NaN,
+      "overshoot_ratio": 0.0,
+      "settling_time": NaN,
+      "offset": -7.730980392156862,
+      "iae": 60.892244999999996
+    }
+  ]
+}

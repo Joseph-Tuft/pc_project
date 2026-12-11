@@ -1,0 +1,24 @@
+{
+  "file": "dist_pitch_imc_mod_20261210_222144.csv",
+  "test": "DIST",
+  "axis": "pitch",
+  "tuning": "Kc=0.1800, tauI=0.0550 s, tauD=0.0099 s",
+  "disturbances": [
+    {
+      "t_event": 3.018,
+      "dist_change": 15.0,
+      "peak_dev": -14.97,
+      "t_peak": 0.020000000000000018,
+      "recovery_time": NaN,
+      "iae": 53.905105000000006
+    },
+    {
+      "t_event": 10.009,
+      "dist_change": -15.0,
+      "peak_dev": -24.85,
+      "t_peak": 0.1999999999999993,
+      "recovery_time": NaN,
+      "iae": 112.46768500000003
+    }
+  ]
+}
